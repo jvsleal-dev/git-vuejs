@@ -1,0 +1,32 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* VARIÁVEIS DE CORES */
+:root {
+  --primary: #1D4046;
+  --secondary: #145046;
+  --dark: #173338c9;
+  --light: #f9f9f9;
+  --text: #172425;
+}
+
+/* FONTE */
+body {
+  padding: 0px;
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+  background: var(--primary);
+  color: white;
+}
+h1,h2,h3{
+  font-family: 'Montserrat', sans-serif;
+}
+p{
+  font-family: Arial, Helvetica, sans-serif;
+
+}
+

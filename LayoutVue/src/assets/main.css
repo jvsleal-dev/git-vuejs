@@ -1,0 +1,53 @@
+/* ===============================
+   IMPORTAÇÃO DE FONTE
+================================ */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap');
+
+/* ===============================
+   VARIÁVEIS GLOBAIS DO SITE
+   (CORES E FONTES)
+================================ */
+:root {
+  /* COR PRINCIPAL */
+  --cor-primaria: #f97316;
+  --cor-primaria-hover: #ea580c;
+  --cor-primaria-clara: #ffedd5;
+
+  /* FUNDOS */
+  --cor-fundo-site: #f9fafb;
+  --cor-fundo-escuro: #0f172a;
+  --cor-branco: #ffffff;
+
+  /* TEXTOS */
+  --texto-principal: #1f2933;
+  --texto-secundario: #64748b;
+
+  /* STATUS */
+  --cor-sucesso: #22c55e;
+  --cor-erro: #ef4444;
+
+  /* FONTE PADRÃO */
+  --fonte-padrao: 'Inter', sans-serif;
+}
+
+/* ===============================
+   RESET BÁSICO
+================================ */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ===============================
+   CORPO DO SITE
+================================ */
+body {
+  font-family: var(--fonte-padrao);
+  background: var(--cor-fundo-site);
+  color: var(--texto-principal);
+}
+
+/* ===============================
+   HEADER
+================================ */
